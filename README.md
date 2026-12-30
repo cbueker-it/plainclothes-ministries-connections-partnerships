@@ -17,7 +17,6 @@ We believe in complementing rather than competing with other Christian ministrie
 - [Christian Ministries](#christian-ministries)
 - [Evangelists and Missionaries](#evangelists-and-missionaries)
 - [Christian Content Creators](#christian-content-creators)
-- [Established Ministry Partnerships](#established-ministry-partnerships)
 - [Connect and Collaborate](#connect-and-collaborate)
 - [Plainclothes Ministries Resources](#plainclothes-ministries-resources)
 
@@ -80,9 +79,15 @@ Each level has independent value. We welcome opportunities for relationships to 
 
 **Local Churches**
 
-This section documents connections with local churches that share an interest in evangelism, discipleship, community outreach and advancing the Kingdom of God.
-
 We seek to complement the work of local congregations and encourage those we minister to become actively involved in biblically grounded churches.
+
+The following local churches are provided as resources for Christian fellowship, biblical teaching, spiritual growth and community involvement.
+
+- Mosaic Church — Milford, Ohio. Biblical teaching, Christian fellowship, spiritual growth and Celebrate Recovery.
+  - [Mosaic Church](https://www.mosaiccincinnati.com/)
+
+- Milford Christian Church — Milford, Ohio. Christian fellowship, biblical teaching, community outreach and support for local and international missionary work.
+  - [Milford Christian Church](https://www.milfordchurch.org/)
 
 ---
 
@@ -90,9 +95,15 @@ We seek to complement the work of local congregations and encourage those we min
 
 **Christian Ministries**
 
-This section documents connections with Christian ministries that share similar biblical foundations, ministry objectives or approaches to serving others.
+This section features Christian ministries whose work reflects shared ministry objectives or areas of interest.
 
 We welcome opportunities to exchange resources, recognize one another's work and explore meaningful collaboration.
+
+- Billy Graham Evangelistic Association — Gospel proclamation, evangelism training, biblical education, prayer and digital evangelism.
+  - [Billy Graham Evangelistic Association](https://billygraham.org/)
+
+- Urban Outreach NKY — Greater Cincinnati and Northern Kentucky. Relational outreach, practical compassion, homelessness ministry, evangelism and discipleship.
+  - [Urban Outreach NKY](https://urbanoutreachnky.com/)
 
 ---
 
@@ -100,9 +111,15 @@ We welcome opportunities to exchange resources, recognize one another's work and
 
 **Evangelists and Missionaries**
 
-This section documents connections with local, national and international evangelists and missionaries.
+This section features local, national and international evangelists and missionaries whose work reflects shared interests in Gospel proclamation, relational outreach and discipleship.
 
 We value opportunities to exchange testimonies, outreach methodologies, educational resources and practical ministry experiences.
+
+- Scott & Dalia Coulson — Street Level Ministry, Minnesota. Husband-and-wife missionary work, street evangelism, relational outreach and equipping fellow believers.
+  - [Street Level Ministry — Our Missionaries](https://streetlevelministry.org/our-missionaries/)
+
+- Al Terhune — Takin' It 2 The Streets Ministries, New Jersey. Street evangelism, practical evangelism training and collaboration with local churches.
+  - [Takin' It 2 The Streets Ministries](https://www.takinit.org/)
 
 *As iron sharpens iron, so one person sharpens another.* — Proverbs 27:17
 
@@ -112,13 +129,24 @@ We value opportunities to exchange testimonies, outreach methodologies, educatio
 
 **Christian Content Creators**
 
-This section documents connections with Christian content creators who use technology, music, literature, visual art and digital media to share biblical truth and glorify Jesus Christ.
+This section features Christian content creators who use technology, music, literature, visual art and digital media to share biblical truth and glorify Jesus Christ.
 
 We recognize technology as a resource that can be responsibly stewarded to advance the Kingdom of God.
 
----
+- Bryce Crawford — Christian evangelism, public outreach, biblical conversations, podcasts and digital evangelism.
+  - [Bryce Crawford Ministries](https://brycecrawford.org/)
+  - [Instagram — Bryce Crawford](https://www.instagram.com/brycecrawford/)
 
-<a name="established-ministry-partnerships"></a>
+- Nicholas Bowling — Street evangelism, Gospel proclamation, Christian encouragement and equipping fellow believers through digital media.
+  - [Nicholas Bowling Ministries](https://www.nicholasbowling.com/)
+  - [Instagram — Nicholas Bowling](https://www.instagram.com/nicholasbowling/)
+  - [YouTube — Nicholas Bowling](https://www.youtube.com/nicholasbowling)
+
+**Resource and Relationship Transparency**
+
+The inclusion of churches, ministries, evangelists, missionaries and Christian content creators in this repository does not imply an established relationship, reciprocal recognition, formal partnership or agreement with every theological position expressed.
+
+Established ministry connections and partnerships will be explicitly identified as they develop.
 
 ---
 
