@@ -72,7 +72,7 @@ We encourage fellow believers to exercise biblical discernment when engaging wit
 
 At Plainclothes Ministries, we recognize three distinct levels of ministry engagement: ministry connection, reciprocal ministry connection and active ministry partnership. A ministry connection involves establishing communication, recognizing the work of fellow believers and sharing their ministry resources with others. A reciprocal ministry connection involves mutual recognition through exchanging website links, ministry descriptions and relevant resources. An active ministry partnership involves intentional collaboration, promoting one another's ministry, providing opportunities for congregational engagement and actively supporting shared Kingdom-building objectives.
 
-Each level has independent value. Not every ministry connection needs to develop into an active partnership. We welcome opportunities for relationships to develop organically through mutual agreement, biblical discernment, trust and prayer. Our emphasis is on complementing rather than competing with fellow ministries and advancing the Kingdom of God together.
+Each level has independent value. We welcome opportunities for relationships to develop organically through mutual agreement, biblical discernment, trust and prayer. Our emphasis is on complementing rather than competing with fellow ministries and advancing the Kingdom of God together.
 
 ---
 
